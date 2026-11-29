@@ -4,3 +4,4 @@ week04/restore-check/
 .env
 kubectl
 minikube-linux-amd64
+guestbook/keep.log
